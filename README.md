@@ -25,7 +25,19 @@ Direct code contributions merged into industry-standard open source repositories
 | :--- | :--- | :--- | :---: |
 | **Google** (`google-gemini/cookbook`) | `AI Framework & Dev Platform` | [**#1445**](https://github.com/google-gemini/cookbook/pull/1445): Preserve multiline strings with magic-like syntax in nblint<br/>[**#1436**](https://github.com/google-gemini/cookbook/pull/1436): Exclude fenced code blocks from markdown anchor extraction | [![Merged](https://img.shields.io/badge/PR_%231445-Merged-8957e5?style=flat-square&logo=google&logoColor=white)](https://github.com/google-gemini/cookbook/pull/1445)<br/>[![Merged](https://img.shields.io/badge/PR_%231436-Merged-8957e5?style=flat-square&logo=google&logoColor=white)](https://github.com/google-gemini/cookbook/pull/1436) |
 | **Tenstorrent** (`tt-metal`) | `Silicon Kernels & Math Ops` | [**#55598**](https://github.com/tenstorrent/tt-metal/pull/55598): Prevent non-finite NaN in Moreh `norm_backward` for zero-norm slices | [![Merged](https://img.shields.io/badge/PR_%2355598-Merged-8957e5?style=flat-square&logo=git&logoColor=white)](https://github.com/tenstorrent/tt-metal/pull/55598) |
-| **Qdrant** (`fastembed`) | `Vector Embedding Runtime` | [**#717**](https://github.com/qdrant/fastembed/pull/717): Normalize dynamic tokenizer padding for ONNX embedding pipelines *(co-author)* | [![Merged](https://img.shields.io/badge/PR_%23717-Merged-8957e5?style=flat-square&logo=git&logoColor=white)](https://github.com/qdrant/fastembed/pull/717) |
+| **Qdrant** (`fastembed`) | `Vector Embedding Runtime` | [**#722**](https://github.com/qdrant/fastembed/pull/722): Support explicit max_length override during tokenizer loading<br/>[**#717**](https://github.com/qdrant/fastembed/pull/717): Normalize dynamic tokenizer padding for ONNX embedding pipelines *(co-author)* | [![Merged](https://img.shields.io/badge/PR_%23722-Merged-8957e5?style=flat-square&logo=git&logoColor=white)](https://github.com/qdrant/fastembed/pull/722)<br/>[![Merged](https://img.shields.io/badge/PR_%23717-Merged-8957e5?style=flat-square&logo=git&logoColor=white)](https://github.com/qdrant/fastembed/pull/717) |
+
+---
+
+---
+
+## Upstream Core Code Reviews & Verification
+
+Rigorous technical audits, parity verification, and edge-case testing for upstream machine learning runtimes:
+
+| Organization / Project | Component | Peer Review Scope & Impact | Outcome |
+| :--- | :--- | :--- | :---: |
+| **vLLM** (`vllm-project/vllm`) | `Rust Frontend & Engine` | [**#68488**](https://github.com/vllm-project/vllm/pull/68488): Independent mathematical and parity verification of `top_logprobs` deduplication across Rust and Python engines under UTF-8 byte-fallback token collisions (Thai, CJK, Emoji) | [![Verified & Merged](https://img.shields.io/badge/Peer_Review-Approved_%26_Merged-8957e5?style=flat-square&logo=python&logoColor=white)](https://github.com/vllm-project/vllm/pull/68488#issuecomment-7214436593) |
 
 ---
 
