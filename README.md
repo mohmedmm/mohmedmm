@@ -29,8 +29,6 @@ Direct code contributions merged into industry-standard open source repositories
 
 ---
 
----
-
 ## Upstream Core Code Reviews & Verification
 
 Rigorous technical audits, parity verification, and edge-case testing for upstream machine learning runtimes:
